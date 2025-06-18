@@ -44,5 +44,4 @@
 <img src="https://github.com/user-attachments/assets/d4afa5d2-44df-45bf-a9cd-99a37093a99e" width="20%" />
 
 ## UploadProductPage
-<img src="![upload product](https://github.com/user-attachments/assets/2e5c188f-4289-470d-868f-f1af259c3d82)
-" width="20%" />
+<img src="https://github.com/user-attachments/assets/7c0141ff-39f9-44be-9442-6de1162977f7" width="20%" />
